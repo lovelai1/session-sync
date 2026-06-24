@@ -1,0 +1,23 @@
+# ---------------------------------------------------------------
+# SessionSync config
+# ---------------------------------------------------------------
+
+# Path to session_id.json written by MCXboxBroadcast.
+# On Pterodactyl / Spigot this is usually:
+#   plugins/Geyser-Spigot/extensions/MCXboxBroadcast/session_id.json
+# Adjust if your Geyser build folder is different (e.g. Geyser-Velocity).
+file-path: "plugins/Geyser-Spigot/extensions/MCXboxBroadcast/session_id.json"
+
+# Port the built-in HTTP server listens on.
+# Open this port in your firewall / Pterodactyl allocation so your PC can reach it.
+# Then fetch:  http://<server-ip>:<http-port>/session
+http-port: 8765
+
+# How often (seconds) to re-read the file and check for changes.
+poll-interval: 5
+
+# Optional: URL to POST the new JSON to whenever session_id changes.
+# Leave empty ("") to disable.
+# Example: "https://your-site.com/api/session-update"
+#          or a Discord webhook (will receive a raw JSON body, not embed)
+webhook-url: ""

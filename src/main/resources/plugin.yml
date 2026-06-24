@@ -1,0 +1,8 @@
+name: SessionSync
+version: '${project.version}'
+main: com.example.sessionsync.SessionSyncPlugin
+api-version: '1.21'
+description: >
+  Watches session_id.json dumped by MCXboxBroadcast and serves it
+  over a tiny built-in HTTP server so any PC on the network can fetch it.
+authors: [ you ]
